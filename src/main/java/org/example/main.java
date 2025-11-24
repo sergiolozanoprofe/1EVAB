@@ -11,13 +11,13 @@ public class main {
         boolean salir = false;
 
         while (!salir) {
-            System.out.println("\n=== AGENDA ===");
-            System.out.println("1. Listar");
-            System.out.println("2. Buscar por día");
-            System.out.println("3. Buscar por nombre");
-            System.out.println("4. Añadir");
-            System.out.println("5. Eliminar");
-            System.out.println("6. Salir");
+            System.out.println(Constantes.AGENDA);
+            System.out.println(Constantes.LISTAR);
+            System.out.println(Constantes.BUSCAR_POR_DÍA);
+            System.out.println(Constantes.BUSCAR_POR_NOMBRE);
+            System.out.println(Constantes.AÑADIR);
+            System.out.println(Constantes.ELIMINAR);
+            System.out.println(Constantes.SALIR);
 
             String opcion = sc.nextLine();
 
@@ -29,7 +29,7 @@ public class main {
                     break;
 
                 case "2":
-                    System.out.print("Día: ");
+                    System.out.print(Constantes.DÍA);
                     int dia = Integer.parseInt(sc.nextLine());
                     for (cumpleAgenda c : repo.BuscarPorDia(dia)) {
                         System.out.println(c.GetNombre());
@@ -37,23 +37,23 @@ public class main {
                     break;
 
                 case "3":
-                    System.out.print("Nombre: ");
+                    System.out.print(Constantes.NOMBRE);
                     cumpleAgenda c = repo.BuscarPorNombre(sc.nextLine());
                     if (c != null) System.out.println(c.GetNombre());
                     break;
 
                 case "4":
-                    System.out.print("Nombre: ");
+                    System.out.print(Constantes.NOMBRE);
                     String nombre = sc.nextLine();
-                    System.out.print("Día: ");
+                    System.out.print(Constantes.DÍA);
                     int d = Integer.parseInt(sc.nextLine());
-                    System.out.print("Mes: ");
+                    System.out.print(Constantes.MES);
                     int m = Integer.parseInt(sc.nextLine());
                     repo.AddCumple(new cumpleAgenda(nombre, d, m));
                     break;
 
                 case "5":
-                    System.out.print("Eliminar nombre: ");
+                    System.out.print(Constantes.ELIMINAR_NOMBRE);
                     repo.EliminarPorNombre(sc.nextLine());
                     break;
 
