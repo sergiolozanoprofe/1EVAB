@@ -2,25 +2,25 @@ package org.example;
 
 public class cumpleAgenda {
 
-    private String Nombre;
-    private int Dia;
-    private int Mes;
+    private String nombre;
+    private int dia;
+    private int mes;
 
     public cumpleAgenda(String nombre, int dia, int mes) {
-        this.Nombre = nombre;
-        this.Dia = dia;
-        this.Mes = mes;
+        this.nombre = nombre;
+        this.dia = dia;
+        this.mes = mes;
     }
 
-    public String GetNombre() {
-        return Nombre;
+    public String getNombre() {
+        return nombre;
     }
 
-    public int GetDia() {
-        return Dia;
+    public int getDia() {
+        return dia;
     }
 
-    public int GetMes() {
-        return Mes;
+    public int getMes() {
+        return mes;
     }
 }
