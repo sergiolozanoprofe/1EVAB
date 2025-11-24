@@ -17,7 +17,7 @@ public class cumpleRepo {
 
     public cumpleAgenda BuscarPorNombre(String nombre) {
         for (cumpleAgenda c : Lista) {
-            if (c.GetNombre().equalsIgnoreCase(nombre)) {
+            if (c.getNombre().equalsIgnoreCase(nombre)) {
                 return c;
             }
         }
@@ -27,14 +27,14 @@ public class cumpleRepo {
     public List<cumpleAgenda> BuscarPorDia(int dia) {
         List<cumpleAgenda> resultado = new ArrayList<>();
         for (cumpleAgenda c : Lista) {
-            if (c.GetDia() == dia) {
+            if (c.getDia() == dia) {
                 resultado.add(c);
             }
         }
         return resultado;
     }
 
-    public boolean EliminarPorNombre(String nombre) {
+    public boolean eliminarPorNombre(String nombre) {
         cumpleAgenda encontrado = BuscarPorNombre(nombre);
         if (encontrado != null) {
             Lista.remove(encontrado);
