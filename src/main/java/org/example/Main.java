@@ -7,11 +7,11 @@ import java.util.Scanner;
  * @author Gianfranco Castelli
  */
 
-public class main {
+public class    Main {
 
     public static void main(String[] args) {
 
-        cumpleRepo repo = new cumpleRepo();
+        CumpleRepo repo = new CumpleRepo();
         Scanner sc = new Scanner(System.in);
         boolean salir = false;
 
@@ -49,7 +49,7 @@ public class main {
 
             switch (opcion) {
                 case "1":
-                    for (cumpleAgenda c : repo.GetLista()) {
+                    for (CumpleAgenda c : repo.GetLista()) {
                         System.out.println(c.GetNombre());
                     }
                     break;
@@ -57,14 +57,14 @@ public class main {
                 case "2":
                     System.out.print("Día: ");
                     final int DIA = Integer.parseInt(sc.nextLine());
-                    for (CumpleAgenda c : repo.BuscarPorDia(dia)) {
+                    for (CumpleAgenda c : repo.BuscarPorDia(DIA)) {
                         System.out.println(c.GetNombre());
                     }
                     break;
 
                 case "3":
                     System.out.print("Nombre: ");
-                    cumpleAgenda c = repo.BuscarPorNombre(sc.nextLine());
+                    CumpleAgenda c = repo.BuscarPorNombre(sc.nextLine());
                     if (c != null) System.out.println(c.GetNombre());
                     break;
 
