@@ -1,7 +1,11 @@
 package org.example;
-
+/**
+ * @author
+ */
 public class CumpleAgenda {
-
+    /**
+     * Programa para agendar un dia, un mes y con un nombre específico
+     */
     String Nombre;
     int Dia;
     int Mes;

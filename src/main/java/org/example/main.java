@@ -1,10 +1,15 @@
 package org.example;
+/**
+ * @author
+ */
 
 import java.util.List;
 import java.util.Scanner;
 
 public class main {
-
+    /**
+     * Esta clase es el resumen y uso de los cumples
+     */
     public static void main(String[] args) {
 
         CumpleRepo repo = new CumpleRepo();

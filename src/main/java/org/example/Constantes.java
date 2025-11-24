@@ -1,5 +1,11 @@
 package org.example;
+/**
+ * @author
+ */
 
+/**
+ * Esta es la extraccion de las constantes del main
+ */
 public class Constantes {
     public static final String STRING = "\n=== AGENDA ===";
     public static final String LISTAR = "1. Listar";

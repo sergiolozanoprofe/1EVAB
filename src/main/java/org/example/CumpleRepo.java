@@ -1,10 +1,14 @@
 package org.example;
-
+/**
+ * @author
+ */
 import java.util.ArrayList;
 import java.util.List;
 
 public class CumpleRepo {
-
+    /**
+     * Programa para recibir nombre, guardar en lista, y solicitar el nombre al usuario si quiere saber si está añadido en la lista o no
+     */
     public List<CumpleAgenda> Lista = new ArrayList<>();
 
     public List<CumpleAgenda> getlista() {
