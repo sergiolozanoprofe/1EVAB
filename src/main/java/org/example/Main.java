@@ -1,6 +1,11 @@
 package org.example;
 
 import java.util.Scanner;
+/**
+ * Esta clase nos muestra un menu en el que podemos gestionar una agenda
+ en la cual tenemos opciones como listar, consultar datos por dia y/o nombre, añadir o eliminar a la agenda
+ * @author Gianfranco Castelli
+ */
 
 public class main {
 
@@ -11,12 +16,33 @@ public class main {
         boolean salir = false;
 
         while (!salir) {
+            /**
+             * TITULO
+             */
             System.out.println("\n=== AGENDA ===");
+            /**
+             * opcion para crear lista de los datos de la agenda
+             */
             System.out.println("1. Listar");
+            /**
+             * Buscar por dia ya listado en la agenda
+             */
             System.out.println("2. Buscar por día");
+            /**
+             * Buscar por nombre ya listado en la agenda
+             */
             System.out.println("3. Buscar por nombre");
+            /**
+             * Añadir a la agenda
+             */
             System.out.println("4. Añadir");
+            /**
+             * Eliminar de la agenda
+             */
             System.out.println("5. Eliminar");
+            /**
+             * Salir del programa
+             */
             System.out.println("6. Salir");
 
             String opcion = sc.nextLine();

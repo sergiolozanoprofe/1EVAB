@@ -2,7 +2,10 @@ package org.example;
 
 import java.util.ArrayList;
 import java.util.List;
-
+/**
+ * Esta clase nos muestra si al buscar en la agenda, se encuentran los datos
+ * @author Gianfranco Castelli
+ */
 public class CumpleRepo {
 
     private List<CumpleAgenda> Lista = new ArrayList<>();

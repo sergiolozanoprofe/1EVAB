@@ -1,5 +1,8 @@
 package org.example;
-
+/**
+ * Esta clase nos muestra si al buscar en la agenda, se encuentran los datos
+ * @author Gianfranco Castelli
+ */
 public class CumpleAgenda {
 
    final private String Nombre;
