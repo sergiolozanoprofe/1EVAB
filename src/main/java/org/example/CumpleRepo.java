@@ -3,6 +3,9 @@ package org.example;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * esto creo que agrega del dia de cumpleaños a un dia de la agenda
+ */
 public class CumpleRepo {
 
     private final List<CumpleAgenda> Lista = new ArrayList<>();

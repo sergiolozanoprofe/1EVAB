@@ -1,7 +1,9 @@
 package org.example;
 
 public class CumpleAgenda {
-
+    /**
+     * esto supongo que crea la lista de la agenda con los dias y el mes correspondiente
+     */
     String Nombre;
     int Dia;
     int Mes;
