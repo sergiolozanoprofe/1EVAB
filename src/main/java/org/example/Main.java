@@ -2,11 +2,11 @@ package org.example;
 
 import java.util.Scanner;
 
-public class Main {
+public class main {
 
     public static void main(String[] args) {
 
-        CumpleRepo repo = new CumpleRepo();
+        cumpleRepo repo = new cumpleRepo();
         Scanner sc = new Scanner(System.in);
         boolean salir = false;
 
@@ -23,7 +23,7 @@ public class Main {
 
             switch (opcion) {
                 case "1":
-                    for (CumpleAgenda c : repo.GetLista()) {
+                    for (cumpleAgenda c : repo.GetLista()) {
                         System.out.println(c.GetNombre());
                     }
                     break;
@@ -38,15 +38,15 @@ public class Main {
 
                 case "3":
                     System.out.print("Nombre: ");
-                    CumpleAgenda c = repo.BuscarPorNombre(sc.nextLine());
+                    cumpleAgenda c = repo.BuscarPorNombre(sc.nextLine());
                     if (c != null) System.out.println(c.GetNombre());
                     break;
 
                 case "4":
                     System.out.print("Nombre: ");
-                    final String nombre = sc.nextLine();
+                    String nombre = sc.nextLine();
                     System.out.print("Día: ");
-                    final int d = Integer.parseInt(sc.nextLine());
+                    int d = Integer.parseInt(sc.nextLine());
                     System.out.print("Mes: ");
                     final int m = Integer.parseInt(sc.nextLine());
                     repo.AddCumple(new CumpleAgenda(nombre, d, m));
