@@ -9,6 +9,7 @@ public class main {
         cumpleRepo repo = new cumpleRepo();
         Scanner sc = new Scanner(System.in);
         boolean salir = false;
+// aqui y en los case del switch se usa el metodo extract para tenerlo separado
 
         while (!salir) {
             System.out.println("\n=== AGENDA ===");
