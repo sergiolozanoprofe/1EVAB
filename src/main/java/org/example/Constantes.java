@@ -11,6 +11,5 @@ public class Constantes {
     public static final String DÍA = "Día: ";
     public static final String NOMBRE = "Nombre: ";
     public static final String ELIMINAR_NOMBRE = "Eliminar nombre: ";
-    public static final String DÍA = "Día: ";
     public static final String MES = "Mes: ";
 }
